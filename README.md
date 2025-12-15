@@ -1,24 +1,24 @@
+## Overview
 
-> Open this page at [https://alnezar.github.io/kart-microbit-motor-control/](https://alnezar.github.io/kart-microbit-motor-control/)
+This project was developed as part of **UQD10801 – ROBOCON I**.  
+It implements a Bluetooth-controlled motor and servo system using the BBC Micro:bit.
 
-## Use as Extension
+The Micro:bit receives simple UART commands (e.g. `up`, `down`, `left`, `right`, `stop`) over Bluetooth and translates them into PWM and digital pin signals to drive DC motors and a servo in real time.
 
-This repository can be added as an **extension** in MakeCode.
+## Features
+- Bluetooth UART command handling
+- PWM-based motor speed and direction control
+- Servo angle control
+- Designed for small robotic vehicle platforms
 
-* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
-* search for **https://github.com/alnezar/kart-microbit-motor-control** and import
+## Development Environment
+This project was built using **Microsoft MakeCode (TypeScript)** for Micro:bit.
 
-## Edit this project
+## Using the Project in MakeCode
+1. Open https://makecode.microbit.org/
+2. Click **Import** → **Import URL**
+3. Paste:https://github.com/alnezar/kart-microbit-motor-control
+4. Open the project to view or modify the firmware
 
-To edit this repository in MakeCode.
-
-* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* click on **Import** then click on **Import URL**
-* paste **https://github.com/alnezar/kart-microbit-motor-control** and click import
-
-#### Metadata (used for search, rendering)
-
-* for PXT/microbit
-<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
+## Notes
+This repository represents **introductory embedded systems coursework** and focuses on direct hardware control rather than advanced firmware architecture.
