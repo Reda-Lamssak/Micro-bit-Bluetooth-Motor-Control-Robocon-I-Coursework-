@@ -12,7 +12,7 @@ The system receives motion and servo commands over Bluetooth UART and converts t
 ## Role and Responsibilities
 
 This project was completed in a team setting.  
-Your contributions focused on **hardware integration and wiring**:
+My contributions focused on **hardware integration and wiring**:
 
 - Assembled the vehicle chassis, mounting the BBC Micro:bit, motor driver module, DC motors, servo, and battery pack.  
 - Designed and implemented all **wiring** between the Micro:bit, motor driver, power rails, motors, and servo according to the circuit requirements.  
